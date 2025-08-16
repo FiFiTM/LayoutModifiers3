@@ -9,11 +9,18 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        HStack(alignment: .center, spacing: 20) {
+            Text("Item 1")
+                .font(.body)
+                .foregroundColor(.primary)
+            
+            Text("Item 2")
+                .font(.body)
+                .foregroundColor(.primary)
+            
+            Text("Item 3")
+                .font(.body)
+                .foregroundColor(.primary)
         }
         .padding()
     }
